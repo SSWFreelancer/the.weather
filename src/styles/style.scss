@@ -1,0 +1,21 @@
+@use "variables.scss" as *;
+@use "reset.scss";
+
+@import url("https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&display=swap");
+
+body {
+  overflow-x: hidden;
+  font-family: "Onest", serif;
+  font-weight: 400;
+  line-height: 1.4;
+  font-size: 16px;
+  background: #2a5f86;
+  color: #ffffff;
+  font-style: normal;
+}
+
+#app {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
